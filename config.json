@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggerderify",
+        "uuid": 396924,
+        "checksum": "wzqnp6"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
